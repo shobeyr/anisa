@@ -1,0 +1,5 @@
+nginxDeploy:
+  replicaCount: 10
+  imageName: repo.serverops.ir/nginx:1.23
+service:
+  serviceType: NodePort
